@@ -1162,7 +1162,7 @@ const SideBar = ({ syncOrders, picklistRecords }) => {
             </button>
 
             {/* MRP Tags Dropdown */}
-            <div className="relative">
+            {/* <div className="relative">
               <button
                 onClick={() => setShowDropdown(!showDropdown)}
                 disabled={downloading}
@@ -1221,7 +1221,7 @@ const SideBar = ({ syncOrders, picklistRecords }) => {
                   </ul>
                 </div>
               )}
-            </div>
+            </div> */}
 
             {/* QR Code Sheet Button */}
             <button
