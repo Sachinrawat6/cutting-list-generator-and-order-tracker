@@ -844,9 +844,9 @@ const SideBar = ({ syncOrders, picklistRecords }) => {
           `"${pattern.style_name || 'Qurvii Products'}"`,
           `"${getSplitParentStyle(order.style_number) !== 'NA' ? getSplitParentStyle(order.style_number) : ''}"`,
           `"${pattern.style_2 || ''}"`,
-          `"${pattern.accessory1 || ''}"`,
-          `"${pattern.accessory2 || ''}"`,
-          `"${pattern.wash_care || ''}"`,
+          `${pattern.accessory1 || ''}`,
+          `${pattern.accessory2 || ''}`,
+          `${pattern.wash_care || ''}`,
           `"${order.order_id || ''}"`,
           `"https://quickchart.io/qr?text=${order.order_id || ''}"`,
         ];
