@@ -17,6 +17,8 @@ import SecondAttempt from './pages/SecondAttempt';
 import AlterLog from './pages/AlterLog';
 import EmergencyCuttingList from './pages/EmergencyCuttingList';
 import OrderStatusTracker from './pages/OrderStatusTracker';
+import QrWithUrl from './pages/QrWithUrl';
+import ViewQrData from './pages/QrCodeView';
 
 const App = () => {
   return (
@@ -44,6 +46,8 @@ const App = () => {
               <Route path="/second_attempt" element={<SecondAttempt />} />
               <Route path="/quick_cutting" element={<EmergencyCuttingList />} />
               <Route path="/track" element={<OrderStatusTracker />} />
+              <Route path="/scan-qr" element={<QrWithUrl />} />
+              <Route path="/download-qr-with-url" element={<ViewQrData />} />
             </Routes>
           </PicklistRecordContextProvider>
         </main>
